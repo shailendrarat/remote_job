@@ -43,7 +43,7 @@ if st.button("Search Jobs 🚀"):
     else:
         try:
             url = (
-                f"http://127.0.0.1:8000/search-jobs/"
+                f"https://remote-job-1yxj.onrender.com/search-jobs/"
                 f"?skills={skills}&experience={experience}"
             )
 
